@@ -1,0 +1,10 @@
+# kustomize/base/deployment.yaml (snippet)
+spec:
+  template:
+    spec:
+      containers:
+      - name: my-app
+        image: myregistry.io/app:latest
+        envFrom:
+        - configMapRef:
+            name: app-config-map # Use the base name
